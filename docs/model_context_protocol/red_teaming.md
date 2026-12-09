@@ -14,8 +14,8 @@ You can find here tools, payloads, notes for testing the security boundaries of 
 | Date | Repo | Description | Stars | Watchers | Contributors | Link |
 |------|------|-------------|-------|----------|--------------|------|
 | N/A | Decepticon | No description | ⭐ 0 | 👁️ 0 | 👥 0 | [Decepticon](https://github.com/PurpleAILAB/Decepticon) |
-| 2026-12-08 | promptfoo | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic. | ⭐ 28131 | 👁️ 83 | 👥 428 | [promptfoo](https://github.com/promptfoo/promptfoo) |
-| 2026-12-07 | agent-scan | Security scanner for AI agents, MCP servers and agent skills. | ⭐ 3329 | 👁️ 12 | 👥 29 | [agent-scan](https://github.com/snyk/agent-scan) |
+| 2026-12-08 | promptfoo | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic. | ⭐ 28179 | 👁️ 85 | 👥 428 | [promptfoo](https://github.com/promptfoo/promptfoo) |
+| 2026-12-08 | agent-scan | Security scanner for AI agents, MCP servers and agent skills. | ⭐ 3330 | 👁️ 12 | 👥 29 | [agent-scan](https://github.com/snyk/agent-scan) |
 <!-- END_DATA_MODEL_CONTEXT_PROTOCOL_RED_TEAMING_TOOLS_SOURCES -->
 
 ---
