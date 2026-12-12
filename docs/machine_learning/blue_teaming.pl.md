@@ -58,7 +58,7 @@ Lista narzędzi do różnych działań związanych z ML:
 | Date | Repo | Description | Stars | Watchers | Contributors | Link |
 |------|------|-------------|-------|----------|--------------|------|
 | 2026-12-09 | AugLy | A data augmentations library for audio, image, text, and video. | ⭐ 5099 | 👁️ 79 | 👥 26 | [AugLy](https://github.com/facebookresearch/AugLy) |
-| 2026-08-14 | model-analysis | Model analysis tools for TensorFlow | ⭐ 1272 | 👁️ 60 | 👥 57 | [model-analysis](https://github.com/tensorflow/model-analysis) |
+| 2026-08-14 | model-analysis | Model analysis tools for TensorFlow | ⭐ 1272 | 👁️ 59 | 👥 57 | [model-analysis](https://github.com/tensorflow/model-analysis) |
 | 2020-07-17 | audit-ai | detect demographic differences in the output of machine learning models or other assessments | ⭐ 321 | 👁️ 27 | 👥 7 | [audit-ai](https://github.com/pymetrics/audit-ai) |
 <!-- END_DATA_MACHINE_LEARNING_BLUE_TEAMING_OTHER_TOOLS_SOURCES -->
 
